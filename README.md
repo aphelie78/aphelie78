@@ -4,7 +4,7 @@
 
 ### I'm a Computer Science Engineering Student 👨‍💻
 
-**Python Developer | Discord Bot Developer | Tech Explorer**
+**Python Developer | Discord Developer | Tech Explorer**
 
 *Building things, breaking things, learning how things work.*
 
@@ -18,7 +18,7 @@
 
 - 🎓 First Year CSE Student
 - 🐍 Python Developer
-- 🤖 Discord Bot & Tool Developer
+- 🤖 Discord Developer
 - 🧩 Interested in automation and software development
 - 🌱 Exploring different areas of computer science
 - 🎯 Career path: Still exploring!
