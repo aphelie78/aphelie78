@@ -90,6 +90,7 @@ A multipurpose Discord utility bot built using Python and discord.py.
 ### 🐧 Linux & Shell Scripting
 
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 
 ### 📦 Containers & Orchestration
 
